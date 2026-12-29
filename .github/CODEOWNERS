@@ -1,0 +1,9 @@
+# Code owners: a PR that changes their files requests their review.
+# To own other paths, add lines above the DevOps block in a PR: the last matching line wins, so that block stays last.
+# How it works: compass-infra global/github/README.md, "Code owners".
+
+# DevOps owns the build, CI and deployment files: changes to them need its approval (RWU-2129).
+/.github/              @SimWell-Inc/compass-devops-maintain
+Dockerfile*            @SimWell-Inc/compass-devops-maintain
+.dockerignore          @SimWell-Inc/compass-devops-maintain
+docker-compose*        @SimWell-Inc/compass-devops-maintain
